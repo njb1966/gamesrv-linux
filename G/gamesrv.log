@@ -1,0 +1,61 @@
+2/19/2026 8:21:49 PM  [Info]  Loading Global Settings
+2/19/2026 8:21:49 PM  [Info]  Unable To Load Global Settings...Will Use Defaults
+2/19/2026 8:21:49 PM  [Info]  Starting Ignored IPs Thread
+2/19/2026 8:21:49 PM  [Info]  Starting Timed Events Thread
+2/19/2026 8:21:49 PM  [Info]  Server(s) have started
+2/19/2026 8:21:49 PM  [Info]  GameSrv is online - listening on port(s) 513,23,1123
+2/19/2026 8:21:49 PM  [Info]  WebSocket server listening on 0.0.0.0:1123
+2/19/2026 8:21:49 PM  [Error]  Telnet server error on port 23: Permission denied
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+2/19/2026 8:21:49 PM  [Error]  RLogin server error on port 513: Permission denied
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+2/19/2026 8:22:04 PM  [Error]  RLogin server error on port 513: Permission denied
+2/19/2026 8:22:04 PM  [Error]  Telnet server error on port 23: Permission denied
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+2/19/2026 8:22:19 PM  [Error]  RLogin server error on port 513: Permission denied
+2/19/2026 8:22:19 PM  [Error]  Telnet server error on port 23: Permission denied
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+2/19/2026 8:22:34 PM  [Error]  RLogin server error on port 513: Permission denied
+2/19/2026 8:22:34 PM  [Error]  Telnet server error on port 23: Permission denied
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+  SocketException: Permission denied
+     at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at System.Net.Sockets.TcpListener.Start(Int32 backlog)
+   at GameSrv.Server.ServerThread.ExecuteAsync(CancellationToken ct) in /home/nick/GameSrv/src/GameSrv/Server/ServerThread.cs:line 57
+2/19/2026 8:22:47 PM  [Info]  Received SIGINT, shutting down...
+2/19/2026 8:22:47 PM  [Info]  Server(s) are stopping...
+2/19/2026 8:22:47 PM  [Info]  Stopping Timed Events Thread
+2/19/2026 8:22:47 PM  [Info]  Stopping Timed Events Thread
+2/19/2026 8:22:47 PM  [Info]  Stopping Ignored IPs Thread
+2/19/2026 8:22:47 PM  [Info]  Stopping Ignored IPs Thread

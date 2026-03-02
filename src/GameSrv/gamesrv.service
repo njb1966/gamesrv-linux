@@ -1,0 +1,36 @@
+[Unit]
+Description=GameSrv BBS Door Game Server
+After=network.target
+
+[Service]
+Type=simple
+User=gamesrv
+Group=gamesrv
+WorkingDirectory=/opt/gamesrv
+ExecStart=/usr/bin/dotnet /opt/gamesrv/GameSrv.dll
+Restart=on-failure
+RestartSec=5
+
+# Allow binding to privileged ports (23, 513) without root
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+
+# Security hardening
+ProtectSystem=strict
+ReadWritePaths=/opt/gamesrv
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+RestrictRealtime=true
+
+# QEMU needs /dev/kvm for hardware acceleration (optional but recommended)
+# DeviceAllow=/dev/kvm rw
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=gamesrv
+
+[Install]
+WantedBy=multi-user.target
