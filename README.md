@@ -21,6 +21,9 @@ The original GameSrv was a Windows-based C# BBS door game server. This version p
 - **Legend of the Red Dragon (LORD)** — the classic BBS RPG
 - **TradeWars 2002** — interstellar trading and empire-building
 - **Barren Realms Elite (BRE)** — multiplayer realm management strategy
+- **Solar Realms Elite (SRE)** — empire-building strategy game by Amit Patel
+- **Planets: TEOS** — space exploration and trading
+- **DoorMUD: Land of the Forgotten** — multi-user dungeon door game
 
 ## Building
 
@@ -35,6 +38,23 @@ dotnet run --project src/GameSrv/
 ```
 
 Requires QEMU (`qemu-system-i386`), mtools, and a FreeDOS boot image.
+
+## Door Admin Console
+
+A sysop utility for configuring door games outside of GameSrv. Boots a QEMU FreeDOS VM with the selected door's game image mounted on C:, giving you a full DOS prompt for running sysop tools.
+
+```bash
+./door-admin.sh          # List available doors
+./door-admin.sh sre      # SRE SYSOP, SRE RESET, INSTALL, etc.
+./door-admin.sh lord     # LORDCFG.EXE, etc.
+./door-admin.sh bre      # BRE configuration tools
+./door-admin.sh tw2002   # TradeWars 2002 setup
+```
+
+- Changes made inside the VM are written directly to the game image
+- Safety check warns if a player is currently in the door (concurrent writes can corrupt data)
+- The FreeDOS boot floppy runs in snapshot mode so it won't conflict with running GameSrv instances
+- To exit the VM: **Ctrl+A** then **X**
 
 ## Original Project
 
